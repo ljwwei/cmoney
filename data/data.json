@@ -1,7 +1,7 @@
 {
   "meta": {
     "holidaysCheckedOn": "2026-12-16",
-    "updatedAt": "2026-12-16T12:00:10.895Z"
+    "updatedAt": "2026-12-16T12:33:33.789Z"
   },
   "closedDates": [
     "2026-01-01",
@@ -101,9 +101,9 @@
     "fetchedAt": "2026-12-16T12:00:10.895Z"
   },
   "margin": {
-    "date": "2026-12-15",
-    "balance": 418046497,
-    "prevBalance": 419654018,
-    "fetchedAt": "2026-12-15T12:33:13.773Z"
+    "date": "2026-12-16",
+    "balance": 419647247,
+    "prevBalance": 418046497,
+    "fetchedAt": "2026-12-16T12:33:33.789Z"
   }
 }
