@@ -1,7 +1,7 @@
 {
   "meta": {
     "holidaysCheckedOn": "2026-12-21",
-    "updatedAt": "2026-12-21T05:36:42.284Z"
+    "updatedAt": "2026-12-21T06:48:01.174Z"
   },
   "closedDates": [
     "2026-01-01",
@@ -68,12 +68,12 @@
     "fetchedAt": "2026-12-21T05:36:42.284Z"
   },
   "futures": {
-    "date": "2026-12-18",
-    "foreignNet": -104631,
-    "long": 3820,
-    "short": 108451,
-    "prevForeignNet": -101935,
-    "fetchedAt": "2026-12-18T06:53:04.251Z"
+    "date": "2026-12-21",
+    "foreignNet": -107488,
+    "long": 3546,
+    "short": 111034,
+    "prevForeignNet": -104631,
+    "fetchedAt": "2026-12-21T06:48:01.174Z"
   },
   "institutional": {
     "date": "2026-12-18",
